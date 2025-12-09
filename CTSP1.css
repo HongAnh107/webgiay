@@ -1,0 +1,35 @@
+.product-main {
+  display: flex;
+}
+.product-details li {
+  list-style-type: none;
+}
+.product-img {
+  margin-left: 180px;
+  margin-right: 100px;
+}
+.product-img .anh {
+  width: 500px;
+  height: 500px;
+  border-radius: 10px;
+}
+.new-price {
+  color: red;
+}
+.size-option.selected {
+  border-color: #000;
+  font-weight: bold;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+  color: #000;
+}
+.product-btn {
+  border-radius: 5px;
+  background-color: red;
+  color: white;
+  margin-top: 20px;
+  width: 100px;
+  height: 30px;
+}
+.product-btn:hover {
+  background-color: green;
+}
